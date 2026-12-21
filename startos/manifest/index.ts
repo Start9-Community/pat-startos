@@ -5,7 +5,7 @@ export const manifest = setupManifest({
   id: 'pat',
   title: 'Pat',
   license: 'MIT',
-  packageRepo: 'https://github.com/The-Cryptosquid/pat-startos',
+  packageRepo: 'https://github.com/Start9-Community/pat-startos',
   upstreamRepo: 'https://github.com/la5nta/pat',
   marketingUrl: 'https://getpat.io',
   donationUrl: 'https://liberapay.com/la5nta',

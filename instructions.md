@@ -9,7 +9,7 @@ Pat is for licensed amateur radio operators: it sends and receives Winlink email
 - [Direwolf / AGWPE](https://github.com/la5nta/pat/wiki/AX.25-with-Direwolf) ([source](https://raw.githubusercontent.com/wiki/la5nta/pat/AX.25-with-Direwolf.md)) — packet radio through Direwolf.
 - [ARDOP](https://github.com/la5nta/pat/wiki/ARDOP) ([source](https://raw.githubusercontent.com/wiki/la5nta/pat/ARDOP.md)) — HF through an ARDOP modem.
 - [VARA](https://github.com/la5nta/pat/wiki/VARA) ([source](https://raw.githubusercontent.com/wiki/la5nta/pat/VARA.md)) — HF and FM through a VARA modem.
-- [Peer-to-Peer (P2P) messaging](<https://github.com/la5nta/pat/wiki/Peer-to-Peer-(P2P)-messaging>) ([source](<https://raw.githubusercontent.com/wiki/la5nta/pat/Peer-to-Peer-(P2P)-messaging.md>)) — exchanging mail directly with another station.
+- [Peer-to-peer messaging](https://github.com/la5nta/pat/wiki/Peer-to-Peer-%28P2P%29-messaging) ([source](https://raw.githubusercontent.com/wiki/la5nta/pat/Peer-to-Peer-%28P2P%29-messaging.md)) — exchanging mail directly with another station.
 - [Rig control](https://github.com/la5nta/pat/wiki/Rig-control) ([source](https://raw.githubusercontent.com/wiki/la5nta/pat/Rig-control.md)) — setting the radio's frequency through Hamlib.
 
 ## What you get on StartOS
